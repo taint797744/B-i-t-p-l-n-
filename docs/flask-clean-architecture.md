@@ -1,3 +1,7 @@
+
+# Architecture
+
+```bash
 ├── frontend                    # 👈 THÊM FRONTEND VÀO ĐÂY (Giao diện Streamlit)
 │   ├── user_front.py           # Cổng Thí sinh
 │   ├── jugde_front.py          # Cổng Giám khảo
@@ -34,3 +38,4 @@
 ├── .env                        # Biến môi trường
 ├── requirements.txt            # Thư viện cho Backend
 └── README.md
+```
